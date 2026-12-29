@@ -4,9 +4,17 @@
   _
   _    _    _    _    _     _   _    _    _    _    _    _    _
   @s1  @s2  @s3  @s4  @s5   _   @s6  @s7  @s8  @s9  @s0  _    _
-  @1   @2   @3   @4   @5    _   @6   @7   @8   @9   @0   _
+  @1   @22  @33  @44  @5    _   @6   @77  @88  @99  @0   _
   @l1  @l2  @l3  @l4  @l5   _   @-   @,   @.   @:   @/
             _              @nbs           @sym
 )
 
+(defalias
+  22 (t! hrm_ring   @2)
+  33 (t! hrm_ring   @3)
+  44 (t! hrm_ring   @4)
+  77 (t! hrm_ring   @7)
+  88 (t! hrm_ring   @8)
+  99 (t! hrm_ring   @9)
+)
 ;; vim: set ft=lisp:
