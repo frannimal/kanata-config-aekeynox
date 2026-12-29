@@ -18,6 +18,10 @@
   cpy C-w
   pst C-v
   rdo C-y
+  nwt C-k
+  dup C-i
+  loc C-h
+  fnd C-g
 ))
 (defalias
   cls C-t
