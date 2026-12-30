@@ -10,7 +10,7 @@
   lrld
   f1   f2   f3   f4    f5      @v+   f6    f7    f8    f9    f10  f11  f12
   XX   @cls @bck  @fwd @nwt    @v-   home  @pgdn @pgup end   @lck @b-  @b+
-  @all @sve @stb  @tab @dup    @v0   lft   @dwn  @up   @rgt  @loc _
+  @all @sve @stb  @tab @dup    @v0   lft   down  up    rght  @loc _
   @ndo @cut @cpy  @pst @rdo    _     @wbsp @mvl  @mvr  @wdel @fnd
             @del               _                 @fun
 )
@@ -29,9 +29,6 @@
   sve (t! hrm_ring   @sav)
   stb (t! hrm_middle S-tab)
   tab (t! hrm_index  tab)
-  dwn (t! hrm_index  down)
-  up  (t! hrm_middle up)
-  rgt (t! hrm_ring   rght)
   mwu (mwheel-up    50 120)
   mwd (mwheel-down  50 120)
   mwl (mwheel-left  50 120)
